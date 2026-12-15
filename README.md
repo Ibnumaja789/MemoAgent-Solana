@@ -17,11 +17,11 @@ sharp liquidity changes.
 
 | Trending pools | Research memo |
 | --- | --- |
-| ![Trending Solana pools](docs/screenshots/01-home-trending.png) | ![Sourced research memo](docs/screenshots/02-research-memo.png) |
+| ![Trending Solana pools](Screenshot%201%20home%20trending.png) | ![Sourced research memo](Screenshot%202%20research%20memo.png) |
 
 | What the data cannot verify | Watchlist monitor |
 | --- | --- |
-| ![Cannot-verify list](docs/screenshots/03-cannot-verify.png) | ![Watchlist monitoring log](docs/screenshots/04-watchlist-monitor.png) |
+| ![Cannot-verify list](Screenshot%203%20cannot%20verify.png) | ![Watchlist monitoring log](Screenshot%204%20watchlist%20monitor.png) |
 
 
 ## Why
