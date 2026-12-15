@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MemoAgent Solana — sourced token research memos</title>
+<meta name="description" content="A read-only due-diligence agent that writes sourced research memos on Solana tokens from CoinGecko Onchain data, then monitors your watchlist for liquidity changes. Data by CoinGecko API.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">AI research agent · Solana · read-only</p>
+    <h1>MemoAgent <span>Solana</span></h1>
+    <p class="lede">Give the agent a token mint. It gathers CoinGecko Onchain pool, liquidity, and activity data, writes a structured research memo where <em>every figure cites its endpoint</em>, lists what the data cannot verify, and then watches the token for sharp liquidity changes. No wallet. No signing. No trades.</p>
+    <p class="mode" id="modeLine">Connecting…</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card ask">
+    <h2>1 · Ask for a memo</h2>
+    <div class="askrow">
+      <input id="mintInput" type="text" spellcheck="false" autocomplete="off"
+             placeholder="Paste a Solana token mint address…"
+             aria-label="Solana token mint address">
+      <button id="memoBtn" class="primary">Write memo</button>
+    </div>
+    <p class="hint">…or pick a trending Solana pool below. The agent researches the pool's base token.</p>
+    <p class="error" id="errorLine" hidden></p>
+    <div id="trending" class="trending"><p class="hint">Loading trending pools…</p></div>
+  </section>
+
+  <section class="card memo" id="memoCard" hidden>
+    <div class="memo-head">
+      <div>
+        <p class="kicker">Research memo</p>
+        <h2 id="memoHeadline"></h2>
+        <p class="hint" id="memoMeta"></p>
+      </div>
+      <div class="memo-actions">
+        <button id="watchBtn">＋ Watch this token</button>
+        <button id="exportMemoJson">Export memo JSON</button>
+        <button id="exportMemoCsv">Export memo CSV</button>
+      </div>
+    </div>
+    <div id="memoSections"></div>
+    <h3>Observed risks <span class="hint">(only what the fetched data supports)</span></h3>
+    <ul id="memoRisks" class="risks"></ul>
+    <h3>What this data cannot verify</h3>
+    <ul id="memoUnverifiable" class="unverifiable"></ul>
+    <p class="disclaimer" id="memoDisclaimer"></p>
+  </section>
+
+  <section class="card watch">
+    <h2>2 · Watchlist monitor</h2>
+    <p class="hint">Watched tokens are re-checked against CoinGecko Onchain. Each check is logged with liquidity / volume / price changes; a liquidity drop of 30%+ raises an alert flag. The watchlist and log live in your browser (localStorage) — nothing is sent anywhere except read-only API calls to this app.</p>
+    <div class="watch-controls">
+      <button id="recheckBtn" class="primary">Re-check watchlist now</button>
+      <label class="toggle"><input type="checkbox" id="autoToggle"> Auto re-check every 5 minutes</label>
+      <button id="exportLogJson">Export log JSON</button>
+      <button id="exportLogCsv">Export log CSV</button>
+      <button id="clearLog">Clear log</button>
+    </div>
+    <div id="watchlist"><p class="hint">Watchlist is empty. Write a memo, then choose “Watch this token”.</p></div>
+    <h3>Monitoring log</h3>
+    <div id="logTable"><p class="hint">No checks logged yet.</p></div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p><strong>Data by CoinGecko API</strong> (CoinGecko Onchain / GeckoTerminal). MemoAgent is a research aid, not financial advice. It never connects a wallet, signs, or trades.</p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
