@@ -4,8 +4,8 @@ Track: **Long Tail: AI Agents with CoinGecko Data** (Superteam × CoinGecko)
 Listing: https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/
 Deadline: 15 Dec 2026 23:59 UTC (16 Dec 2026 06:59 WIB)
 
-- Demo: _TODO — paste Vercel URL (no https:// prefix if the form pre-fills it)_
-- GitHub repo: _TODO — github.com/Ibnumaja789/MemoAgent-Solana_
+- Demo: https://memo-agent-solana.vercel.app (paste without https:// if the form pre-fills it: memo-agent-solana.vercel.app)
+- GitHub repo: https://github.com/Ibnumaja789/MemoAgent-Solana
 - Demo video: _TODO — X/YouTube link_
 - Team X: @mazaibnu
 
@@ -82,10 +82,12 @@ a wallet: all interaction is read-only data.
 
 ## Checklist before submitting
 
-- [ ] Public GitHub repo created, all text files pushed (see file list in the
-      handoff), README links updated with demo + video URLs.
-- [ ] Vercel deployment live; `/api/health` returns ok; home page loads;
-      a memo generates for a real mint; trending pools render.
+- [x] Public GitHub repo created (Ibnumaja789/MemoAgent-Solana), text files
+      pushed, README links updated with demo + repo URLs.
+- [ ] Screenshots uploaded to docs/screenshots/ in the repo (README embeds
+      4 images; PNG upload via GitHub web if the connector cannot).
+- [x] Vercel deployment live (memo-agent-solana.vercel.app); `/api/health`
+      ok keyless; home loads; memo generates for a real mint; trending renders.
 - [ ] Demo video (≤3 min) recorded/uploaded following `docs/DEMO_VIDEO_SCRIPT.md`.
 - [ ] Submission form: demo link, repo link, video link pasted **without**
       `https://` where the field pre-fills it; verify the full ID by tapping

@@ -8,9 +8,21 @@ sharp liquidity changes.
 
 **Data by CoinGecko API** (CoinGecko Onchain / GeckoTerminal).
 
-- Live demo: _TODO — Vercel URL_
+- Live demo: https://memo-agent-solana.vercel.app
+- GitHub repo: https://github.com/Ibnumaja789/MemoAgent-Solana
 - Demo video: _TODO — video link_
 - Built for the Superteam × CoinGecko "Long Tail" hackathon, AI Agents track.
+
+## Screenshots
+
+| Trending pools | Research memo |
+| --- | --- |
+| ![Trending Solana pools](docs/screenshots/01-home-trending.png) | ![Sourced research memo](docs/screenshots/02-research-memo.png) |
+
+| What the data cannot verify | Watchlist monitor |
+| --- | --- |
+| ![Cannot-verify list](docs/screenshots/03-cannot-verify.png) | ![Watchlist monitoring log](docs/screenshots/04-watchlist-monitor.png) |
+
 
 ## Why
 
